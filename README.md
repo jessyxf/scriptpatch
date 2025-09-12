@@ -1,2 +1,2 @@
 # scriptpatch
-this is null patch from https://nullpro.net
+this is null patch from https://www.nullpro.net
